@@ -16,4 +16,7 @@ https://modrinth.com/datapack/neutral-monsters
 
 https://modrinth.com/datapack/woolcarpet-to-string
 
+### openshulk-26.x.jar
+
+https://modrinth.com/plugin/openshulk
 
