@@ -1,0 +1,171 @@
+#
+# ============
+# PVE Nodes
+# ============
+#
+
+Host pve01
+	# General use node
+	# 
+	# --------
+	# Drives
+	# --------
+	# 256 Gb nvme
+	# 500 Gb SATA
+	#
+	# --------
+	# RAM
+	# --------
+	# 16 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 4
+	#
+	HostName 192.168.0.51
+	User root
+	IdentityFile ~/.ssh/pve01
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
+Host pve02
+	# Storage and monitoring node
+	#
+	# --------
+	# Drives
+	# --------
+	# 256Gb nvme
+	# 1Tb SATA HDD
+	#
+	# --------
+	# RAM
+	# --------
+	# 16 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 4
+	#
+	HostName 192.168.0.52
+	User root
+	IdentityFile ~/.ssh/pve02
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
+Host pve03
+	# Minecraft node
+	#
+	# --------
+	# Drives
+	# --------
+	# 256 Gb nvme
+	# Empty SATA
+	#
+	# --------
+	# RAM
+	# --------
+	# 16 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 4
+	#
+	HostName 192.168.0.53
+	User root
+	IdentityFile ~/.ssh/pve03
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
+#
+# ============
+# pve01 VMs
+# ============
+#
+
+Host dbe01
+	# Random debian machine - prune?
+	# 
+	# --------
+	# Drives
+	# --------
+	# 32 Gib
+	#
+	# --------
+	# RAM
+	# --------
+	# 2 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 2
+	#
+	HostName 192.168.0.71
+	User lyra
+	IdentityFile ~/.ssh/dbe01
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
+Host dbe02
+	# Development Debian VM
+	# 
+	# --------
+	# Drives
+	# --------
+	# 150 Gib
+	#
+	# --------
+	# RAM
+	# --------
+	# 10 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 3
+	#
+	HostName 192.168.0.72
+	User lyra
+	IdentityFile ~/.ssh/dbe02
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
+#
+# ============
+# pve02 VMs
+# ============
+#
+
+#
+# ============
+# pve03 VMs
+# ============
+#
+
+Host mcdbe
+	# Minecraft Debian Edition
+	#
+	# --------
+	# Drives
+	# --------
+	# 150 Gib
+	#
+	# --------
+	# RAM
+	# --------
+	# 10 Gib
+	#
+	# --------
+	# Cores
+	# --------
+	# 3
+	#
+	HostName 192.168.0.70
+	User lyra
+	IdentityFile ~/.ssh/mcdbe
+	IdentitiesOnly yes
+	ServerAliveInterval 15
+
